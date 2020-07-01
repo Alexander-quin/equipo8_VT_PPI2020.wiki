@@ -1,1 +1,13 @@
-Welcome to the equipo8_VT_PPI2020 wiki!
+# AQUAMM
+
+
+## RESUMEN DE NUESTRO PROYECTO 
+
+
+
+## CREADORES 
+Alexander Quintana-
+
+Michel Diaz-
+
+Mariana Ávila-
