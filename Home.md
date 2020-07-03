@@ -1,8 +1,7 @@
 # AQUAMM
+Es un proyecto innovador para la sociedad mas vulnerable, los campesinos ya que estos no cuentan con algo tan básico como es el acceso al agua potable.
 
-
-## RESUMEN DE NUESTRO PROYECTO 
-
+Nuestro proyecto les dará un acceso gratuito a información de como potabilizar el agua desde sus casa, sin algún costo o experiencia con el tratado del agua ya que los tendrá e nuestro aplicativo  
 
 
 ## CREADORES 
