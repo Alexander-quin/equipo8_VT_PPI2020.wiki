@@ -24,4 +24,5 @@ Es un servicio para personas vulnerables, especialmente las del campo que tienen
 
 ## Diagrama de Espina de pescado
 
+https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/received_325197058463756.jpeg
 ## Validación del usuario  
