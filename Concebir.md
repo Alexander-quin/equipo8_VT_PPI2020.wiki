@@ -26,5 +26,10 @@
 Es un servicio para personas vulnerables, especialmente las del campo que tienen que potabilizar el agua y muchas veces lo hacen de forma incorrecta o no saben como hacerlo. Se llama AQUAMM y es un aplicativo móvil que permitirá que los campesinos y las personas interesadas, sepan formas efectivas y al alcance de potabilizar el agua, a diferencia de hacer ellos mismos la potabilización sin conocimientos previos o beber el agua sin tratarla, nuestro producto hace que ellos adquieran el conocimiento necesario y sepan que es lo que se debe hacer si no se tiene acceso a agua potable. 
 
 ### Tablero de visión 
+<table>
+  <tr>
+    <td>Tablero de visión</td>
+    <td> </td>
+  <tr>
 
 ## Validación del usuario  
