@@ -23,11 +23,42 @@
 * Justas comunales 
 * Grupos familiares 
 * Lideres 
-### Declaracion 
-
-
-
-
+### Identificación de los interesados 
+<table>
+  <tr>
+    <td>Nombre</td>
+      <td>Claudia ossa fernandez</td>
+      <tr>
+    <td>Función</td>
+      <td>Docente</td>
+       <tr>
+    <td>Relevancia</td>
+      <td>Alta</td>
+      <tr>
+    <td>Rol en el sistema</td>
+      <td>Docente de ciencias naturales en la institución educativa
+Vida Para Todos</td>
+       <tr>
+    <td>Responsabilidades</td>
+      <td>Asesorar y aconsejar el proyecto</td>
+       <tr>
+    <td>Contacto</td>
+      <td>3166588290</td>
+       <tr>
+    <td>Conocimientos</td>
+      <td>Este interesado, conoce las formas mas efectivas y
+económicas de potabilizar agua y todo lo relacionado
+aspectos naturales físicos para tener en cuenta</td>
+      <tr>
+    <td>Disponibilidad</td>
+      <td>Lunes a viernes de 8:00 am a 1:00 pm</td> 
+      <tr>
+    <td>Objetivos</td>
+      <td>Guiar a un exitoso proyecto a su fin, con sus
+conocimientos en el area indicada. Proporcionando
+formas y planes específicos para facilitar el trabajo y que
+sea mas eficaz.</td> 
+</table>
 
 
 
