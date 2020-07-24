@@ -29,7 +29,6 @@ Es un servicio para personas vulnerables, especialmente las del campo que tienen
 <table>
   <tr>
     <td>Tablero de visión</td>
-    <td> </td>
   <tr>
-
+  <td>Interesados</td>
 ## Validación del usuario  
