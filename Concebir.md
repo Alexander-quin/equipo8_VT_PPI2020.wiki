@@ -3,8 +3,10 @@
 
 ## Diagrama de Espina de pescado
 
+
 ##  Declaración de la situación del problema.
- El deficit de agua potable ha bajado en un 80% en las zonas más vulnerables, donde el agua es el recurso indispensable para sobrevivir. Esto es a causa de alcantarillado y a pesar que los recursos del país deben ser utilizados especialmente por estas zonas, no valen quejas, ni reclamos y como propuesta se tiene la implementación de materiales caseros para generar la limpieza del agua y, que esta sea de toda su utilidad.
+ La definís de agua potable ha bajado en un 80% en las zonas más vulnerables, donde el agua es el recurso indispensable para sobrevivir. Esto es a causa de alcantarillado y a pesar que los recursos del país deben ser utilizados especialmente por estas zonas, no valen quejas, ni reclamos y como propuesta se tiene la implementación de materiales caseros para generar la limpieza del agua y, que esta sea de toda su utilidad.
+
 
  ## Identificación de los interesados
  ###  Personas que usaran el sistema 
@@ -31,4 +33,68 @@ Es un servicio para personas vulnerables, especialmente las del campo que tienen
     <td>Tablero de visión</td>
   <tr>
   <td>Interesados</td>
-## Validación del usuario  
+   <td>Necesidades</td>
+    <td>Características
+del
+Producto</td>
+    <td>Beneficios</td>
+    <tr>
+      <td>Personas de
+bajos recursos
+Cliente interesado en
+mejorar su bienestar.</td>
+      <td>Usuarios que no
+pueden pagar
+por agua potable.</td>
+   <td>Permite que el
+usuario nos diga
+su situación y en
+base a eso darle
+nuestra
+asesoría.</td>
+    <td>Brinda una ayuda
+a esas personas
+vulnerables que
+no adquieren
+agua potable.</td>
+   <tr>
+    <td>Estudiantes
+Usuarios interesados ya
+que con los
+conocimientos que
+adquieren pueden ayudar
+a la comunidad.</td>
+   <td>Los que nos
+ayudan a mejorar
+y dará aportes ya
+e que ellos
+también son
+afectados en
+esta situación.</td>
+   <td>Notifica la
+evolución de su
+problema o
+situación.</td>
+    <td>Mejorar la calidad
+de vida en un
+cierto punto.</td>
+       <tr>
+    <td>Personas que se
+identifique
+planteadas
+Interesados que brindad
+asesoría a nuestros
+usuarios.</td>
+    <td>Brindarles un
+apoyo o una
+solución
+temporal a esta
+problemática.</td>
+   <td>mucho mas </td>
+    <td>Ayudar a los
+usuarios a que
+tengan más
+beneficios. </td>  
+
+
+## Validación de usuario 
