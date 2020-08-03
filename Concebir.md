@@ -2,7 +2,7 @@
 
 
 ## Diagrama de Espina de pescado
-
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/9b1a48af505cce7f04429c1716556a87705988c5/received_325197058463756.jpeg?raw=true)
 
 ##  Declaración de la situación del problema.
  El déficit de agua potable ha bajado en un 80% en las zonas más vulnerables, donde el agua es el recurso indispensable para sobrevivir. Esto es a causa de alcantarillado y a pesar que los recursos del país deben ser utilizados especialmente por estas zonas, no valen quejas, ni reclamos y como propuesta se tiene la implementación de materiales caseros para generar la limpieza del agua y, que esta sea de toda su utilidad.
