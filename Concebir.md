@@ -144,17 +144,26 @@ beneficios. </td>
     <td>¿Por qué es importante y útil la idea del proyecto?</td>
     <td>¿Cuál es su publico objetivo (a  quien le serviría)</td>
   <tr>
-    <td>Mariana avila</td>
-    <td>Estudiante</td>
-    <td>Mariana</td>
-     <td> Es muy bueno</td>
-      <td> Los campesina</td> 
+    <td>Brahian Quintana</td>
+    <td>Usuario</td>
+    <td>Brahian quintana</td>
+     <td>por que así podrían ayudar a personas que no cuentan con acceso a agua potable</td>
+      <td> Los campesinos y barrios vulnerables</td> 
   </tr>
 <tr>
-    <td>Celda 4</td>
-    <td>Celda 5</td>
-    <td>Celda 6</td>
-    <td>otra celda</td>
-    <td>celdas</td>
-  </tr>
+    <td>>Estefania QUintana</td>
+    <td>usuario</td>
+    <td>Estefania Quintana</td>
+    <td>por qué así podrían llevar una solución útil para los campesinos</td>
+    <td>Campesinos y periferias de la ciudad</td>
+ </tr>
+
+<tr> 
+    <td>Mirian Amador</td>
+    <td>Usuario</td>
+    <td>Mirian Amador</td>
+    <td>Este es un problema vigente en nuestra sociedad y así podríamos ayudar a los mas vulnerables</td>
+    <td>Barrios e invasiones</td>
+</tr>
+  
 </table>
