@@ -1,4 +1,4 @@
-![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura2.PNG)# Mapa de historia de usuarios 
+# Mapa de historia de usuarios 
 
 
 
@@ -174,7 +174,8 @@ caso de perdida</td>
    <td>arreglar bugs</td>
 </table>
 # Prototipo de baja y alta fidelidad 
-![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura1.PNG?raw=true)
+
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura2.PNG)
 
 
 # Validación de 5 usuario  
