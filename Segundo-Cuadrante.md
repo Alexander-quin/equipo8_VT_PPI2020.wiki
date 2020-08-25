@@ -173,7 +173,8 @@ caso de perdida</td>
      <td></td>
    <td>arreglar bugs</td>
 </table>
-# Prototipo de baja y alta fidelidad 
+
+<h1>Prototipo de baja y alta fidelidad </h1>
 
 
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura1.PNG?raw=true)
