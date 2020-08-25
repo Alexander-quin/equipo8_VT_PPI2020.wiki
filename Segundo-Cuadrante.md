@@ -41,9 +41,140 @@
    <td>Como es el manejo de la pagina</td>
     <td>Vídeo</td>
     <td>Usuarios generales</td>
-
+</table>
 
 # Flujos de tareas
-
+<table>
+  <tr>
+    <td>El usuario ve.</td>
+      <td>como usuario
+quiero un
+apartado donde
+haya un foro, ya
+que requiero
+registrar mis
+dudas y dar mis
+opiniones</td>
+      <td>como usuario
+quiero conocer
+diferentes formas
+de potabilización
+de agua</td>
+      <td>como usuario
+Requiero breve
+introducción en
+la aplicación
+web.</td>
+      <td>como usuario
+requiero una
+interfaz fluida y
+estética
+(ordenada)</td>
+   <td>como usuario
+requiero que la
+pagina este en
+constante
+actualización</td>
+     <tr>
+    <td>El usuario hace.</td>
+      <td>el usuario debe
+encontrarse
+registrado en el
+foro paro poder
+dar sus opiniones</td>
+      <td>el usuario debe ir
+al apartado de
+&quot;métodos de
+potabilización&quot;
+para acceder a
+todo el material</td>
+      <td>un apartado
+explicativo
+donde se
+evidencie el
+buen uso de la
+aplicación</td>
+      <td>programación
+responsive para
+que se adapte a
+todo tipo de
+pantallas</td>
+    <td>subir contenido
+nuevo (métodos
+de potabilización
+nuevos)</td>
+   <tr>
+  <td></td>
+  <td>en caso de no
+estar registrado,
+el usuario debe
+ingresar con una
+cuenta</td>
+    <td>el usuario podrá
+acceder a videos
+explicativos dentro
+de la pagina</td>
+    <td>poner a un
+grupo de beta
+testers que
+chuequeen esta
+funcionalidad</td>
+   <td>realizar un
+diseño fluido y
+entendible para
+el usuario</td>
+    <td>Mejorar la
+calidad de las
+imágenes y de la
+interfaz</td>
+   <tr>
+  <td></td>
+   <td>el sistema
+arrojará una
+alerta para que el
+usuario se dé
+cuenta que no se
+encuentra
+registrado</td>
+   <td>el usuario podrá
+acceder a
+columnas de texto
+dentro de la pagina</td>
+     <td>tutoriales de
+videos y el
+apartado en el
+foro</td>
+    <td></td>
+  <td>nuevos
+apartados</td>
+   <tr>
+  <td></td>
+  <td>guardar la
+contraseña</td>
+   <td>Apartado para
+conocer
+metodologías de
+otras marcas y
+compañías</td>
+  <td></td>
+   <td></td>
+   <td>rapidez en la
+interacción (clics
+y cambios de
+menú)</td>
+   <tr>
+  <td></td>
+  <td>cambiar la
+contraseña o
+recuperarla en
+caso de perdida</td>
+    <td></td>
+     <td></td>
+     <td></td>
+   <td>arreglar bugs</td>
+</table>
 # Prototipo de baja y alta fidelidad 
+
+
+
 # Validación de 5 usuario  
