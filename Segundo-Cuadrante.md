@@ -183,4 +183,6 @@ caso de perdida</td>
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura3.PNG?raw=true)
 
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura4.PNG?raw=true)
+
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura5.PNG?raw=true)
 # Validación de 5 usuario  
