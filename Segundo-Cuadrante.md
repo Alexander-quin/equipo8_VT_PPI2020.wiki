@@ -4,4 +4,3 @@
 
 
 ## cuadro de objetos 
- 
