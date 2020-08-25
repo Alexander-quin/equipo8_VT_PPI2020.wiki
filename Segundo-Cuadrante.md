@@ -1,4 +1,4 @@
-# Mapa de historia de usuarios 
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura2.PNG)# Mapa de historia de usuarios 
 
 
 
