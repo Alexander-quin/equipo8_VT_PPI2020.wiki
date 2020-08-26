@@ -166,4 +166,22 @@ beneficios. </td>
     <td>Barrios e invasiones</td>
 </tr>
   
+<tr> 
+    <td>Keilyn gisela padilla</td>
+    <td>Usuario</td>
+    <td>Keilyn Padilla</td>
+    <td>por que es un problema que se debe solucionar lo antes posible ya que todas las personas necesitamos acceso a agua potable</td>
+    <td>Barrios, campo y periferias</td>
+    
+</tr>
+
+<tr> 
+<td>Jhonatan Quintana</td>
+<td>Usuario</td>
+<td>JHonatan Quinatana</td>
+<td>es un aporte para la sociedad y ayuda a los que necesitan</td>
+<td>su objetivo principal es ayudar y enseñar a las personas que no cuenten con acceso a agua potable</td>
+</tr>
+
+
 </table>
