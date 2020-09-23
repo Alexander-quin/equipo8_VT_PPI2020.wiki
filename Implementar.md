@@ -4,7 +4,7 @@
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/nuevo1.PNG?raw=true)
 
 # MODELO RELACION 
-
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/mm.PNG?raw=true)
 
 # MySQL-BASE DE DATOS DE 3 ENTIDADES 
 
