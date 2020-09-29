@@ -3,7 +3,7 @@
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/megu.PNG?raw=true)
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/nuevo1.PNG?raw=true)
 
-# MODELO RELACION 
+# MODELO RELACIONAL 
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/mm.PNG?raw=true)
 
 # MySQL-BASE DE DATOS DE 3 ENTIDADES 
