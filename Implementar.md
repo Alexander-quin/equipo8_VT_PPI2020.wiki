@@ -1,7 +1,7 @@
 # MODELO ENTIDAD-RELACION
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Usuuuu.PNG?raw=true)
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/megu.PNG?raw=true)
-![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/nuevo1.PNG?raw=true)
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/0af45b10d43cf971aa177a7c0ceeb11eb7e895b0/Modelo%20relacional.PNG?raw=true)
 
 # MODELO RELACIONAL 
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/mm.PNG?raw=true)
