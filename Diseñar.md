@@ -1,4 +1,4 @@
-# Mapa de historia de usuarios 
+# Mapa de historia de usuarios
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/mmmm.PNG?raw=true)
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Captura%20fgdgr.PNG?raw=true)
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/Capturaoki.PNG?raw=true)
