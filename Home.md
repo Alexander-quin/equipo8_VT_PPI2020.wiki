@@ -7,7 +7,7 @@
 
 Alexander Quintana-
 
-Michel Diaz -
+Michel Díaz -
 
 Mariana Ávila-
 ### GRADO
