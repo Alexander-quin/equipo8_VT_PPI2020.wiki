@@ -16,4 +16,4 @@
 ### Primer tabla-Entidad 2USUARIO
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/uruari.PNG?raw=true)
 ### Primer tabla-Entidad 3WEB
-
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/wed.PNG?raw=true)
