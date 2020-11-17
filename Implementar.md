@@ -8,7 +8,7 @@
 
 
 # MySQL-BASE DE DATOS DE 3 ENTIDADES 
-
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/%C3%B1%C3%B1%C3%B1.PNG?raw=true)
 ### Crear base de datos: 
 ### Primer tabla-Entidad 1
 ### Primer tabla-Entidad 2
