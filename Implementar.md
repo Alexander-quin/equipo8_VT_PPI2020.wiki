@@ -8,8 +8,9 @@
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/relacionnnnn.PNG?raw=true)
 # MySQL-BASE DE DATOS DE 3 ENTIDADES 
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/INICI.PNG?raw=true)
+
 ### Primer tabla-Entidad 1FORO
-https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/EL%20USI.PNG?raw=true
+
 
 ### Primer tabla-Entidad 2USUARIO
 
