@@ -7,7 +7,7 @@
 # MODELO RELACIONAL 
 ![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/relacionnnnn.PNG?raw=true)
 # MySQL-BASE DE DATOS DE 3 ENTIDADES 
-
+![](https://github.com/Alexander-quin/equipo8_VT_PPI2020/blob/master/INICI.PNG?raw=true)
 ### Crear base de datos: 
 ### Primer tabla-Entidad 1FORO
 
